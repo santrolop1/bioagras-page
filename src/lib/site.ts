@@ -93,9 +93,11 @@ export const EMAIL: string | null = null;
  * ilustración por la fotografía.
  */
 export const PHOTOS: {
+  hero: { src: string; alt: string } | null;
   recoleccion: { src: string; alt: string } | null;
   planta: { src: string; alt: string } | null;
 } = {
+  hero: null,
   recoleccion: null,
   planta: null,
 };

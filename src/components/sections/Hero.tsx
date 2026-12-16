@@ -1,5 +1,7 @@
+import Image from "next/image";
 import { ArrowDown } from "lucide-react";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
+import { PHOTOS } from "@/lib/site";
 
 export function Hero() {
   return (
@@ -35,19 +37,32 @@ export function Hero() {
         </div>
 
         <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-          <div className="animate-rise relative flex aspect-square flex-col justify-between overflow-hidden rounded-3xl bg-forest p-8 shadow-lift sm:p-10">
-            <span
-              aria-hidden
-              className="absolute -right-10 -top-10 size-40 rounded-full bg-ember/20 sm:size-56"
-            />
-            <span
-              aria-hidden
-              className="absolute -bottom-16 -left-12 size-48 rounded-full bg-deep sm:size-64"
-            />
-            <p className="relative font-display text-sm font-bold uppercase tracking-[0.2em] text-cream/70">
-              BIOAGRAS
-            </p>
-          </div>
+          {PHOTOS.hero ? (
+            <div className="animate-rise relative aspect-square overflow-hidden rounded-3xl bg-forest shadow-lift">
+              <Image
+                src={PHOTOS.hero.src}
+                alt={PHOTOS.hero.alt}
+                fill
+                priority
+                sizes="(min-width: 1024px) 480px, (min-width: 448px) 448px, 100vw"
+                className="object-cover"
+              />
+            </div>
+          ) : (
+            <div className="animate-rise relative flex aspect-square flex-col justify-between overflow-hidden rounded-3xl bg-forest p-8 shadow-lift sm:p-10">
+              <span
+                aria-hidden
+                className="absolute -right-10 -top-10 size-40 rounded-full bg-ember/20 sm:size-56"
+              />
+              <span
+                aria-hidden
+                className="absolute -bottom-16 -left-12 size-48 rounded-full bg-deep sm:size-64"
+              />
+              <p className="relative font-display text-sm font-bold uppercase tracking-[0.2em] text-cream/70">
+                BIOAGRAS
+              </p>
+            </div>
+          )}
           <div className="animate-rise absolute -bottom-6 -right-3 rounded-2xl bg-white p-4 pr-6 shadow-lift [animation-delay:250ms] sm:-bottom-10 sm:-right-10">
             <p className="leading-tight">
               <span className="block font-display text-2xl font-extrabold text-ink sm:text-3xl">20 L</span>
