@@ -1,4 +1,4 @@
-import { WHATSAPP_DISPLAY, whatsappUrl } from "@/lib/site";
+import { PRICE_DISPLAY, WHATSAPP_DISPLAY, whatsappUrl } from "@/lib/site";
 
 export function KeyFacts() {
   return (
@@ -16,7 +16,7 @@ export function KeyFacts() {
           </div>
           <div className="flex flex-col-reverse justify-end gap-2 bg-deep p-7">
             <dt className="text-cream">Por el aceite recolectado</dt>
-            <dd className="font-display text-[1.85rem] font-extrabold leading-[1.1] tracking-tight sm:text-3xl">Te pagamos</dd>
+            <dd className="font-display text-[1.85rem] font-extrabold leading-[1.1] tracking-tight sm:text-3xl">{PRICE_DISPLAY}</dd>
           </div>
           <div className="flex flex-col-reverse justify-end gap-2 bg-deep p-7">
             <dt className="text-cream">WhatsApp</dt>

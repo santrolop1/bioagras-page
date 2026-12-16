@@ -92,7 +92,6 @@ describe("guardián de contenido", () => {
     ["hogares", /hogar/i],
     ["colegios", /colegio/i],
     ["biodiésel", /biodi[eé]sel/i],
-    ["precios por litro", /\$\s?\d/],
     ["correos", /[\w.-]+@[\w-]+\.[a-z]{2,}/i],
     ["redes sociales", /(facebook|instagram|tiktok|linkedin)\.com/i],
     ["texto de relleno", /lorem ipsum/i],

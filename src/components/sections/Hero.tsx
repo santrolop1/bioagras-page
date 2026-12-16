@@ -48,7 +48,7 @@ export function Hero() {
               BIOAGRAS
             </p>
           </div>
-          <div className="animate-rise absolute -left-3 top-6 rounded-2xl bg-white p-4 pr-6 shadow-lift [animation-delay:250ms] sm:-left-10 sm:top-10">
+          <div className="animate-rise absolute -bottom-6 -right-3 rounded-2xl bg-white p-4 pr-6 shadow-lift [animation-delay:250ms] sm:-bottom-10 sm:-right-10">
             <p className="leading-tight">
               <span className="block font-display text-2xl font-extrabold text-ink sm:text-3xl">20 L</span>
               <span className="block text-sm font-medium text-muted">= 1 pimpina</span>

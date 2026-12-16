@@ -59,6 +59,12 @@ export const WHATSAPP_DISPLAY = "301 214 0219";
 
 export const MIN_LITERS = 20;
 
+export const PRICE_PER_LITER_COP = 3000;
+
+export const PRICE_DISPLAY = "$3.000 por litro";
+
+export const PAYMENT_METHODS_DISPLAY = "en efectivo o por Nequi/transferencia, al momento de la recolección";
+
 export const MUNICIPALITIES = [
   "Bucaramanga",
   "Floridablanca",
@@ -111,7 +117,7 @@ export const FAQS = [
   },
   {
     q: "¿Bioagras paga por el aceite?",
-    a: "Sí, Bioagras paga por el aceite recolectado.",
+    a: "Sí. Pagamos $3.000 por litro, en efectivo o por Nequi/transferencia, al momento de la recolección.",
   },
   {
     q: "¿Dónde realizan las recolecciones?",
