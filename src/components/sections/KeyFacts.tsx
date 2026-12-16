@@ -9,28 +9,30 @@ export function KeyFacts() {
         </h2>
         <dl className="grid gap-px overflow-hidden rounded-3xl bg-white/15 sm:grid-cols-2 lg:grid-cols-4">
           <div className="flex flex-col-reverse justify-end gap-2 bg-deep p-7">
-            <dt className="text-mint">Cantidad mínima de recolección</dt>
-            <dd className="font-display text-[1.85rem] font-extrabold leading-[1.1] tracking-tight sm:text-3xl">20 litros</dd>
+            <dt className="text-cream">Cantidad mínima de recolección</dt>
+            <dd className="font-display text-[1.85rem] font-extrabold leading-[1.1] tracking-tight text-ember sm:text-3xl">
+              20 litros
+            </dd>
           </div>
           <div className="flex flex-col-reverse justify-end gap-2 bg-deep p-7">
-            <dt className="text-mint">Por el aceite recolectado</dt>
+            <dt className="text-cream">Por el aceite recolectado</dt>
             <dd className="font-display text-[1.85rem] font-extrabold leading-[1.1] tracking-tight sm:text-3xl">Te pagamos</dd>
           </div>
           <div className="flex flex-col-reverse justify-end gap-2 bg-deep p-7">
-            <dt className="text-mint">WhatsApp</dt>
+            <dt className="text-cream">WhatsApp</dt>
             <dd className="font-display text-[1.85rem] font-extrabold leading-[1.1] tracking-tight sm:text-3xl">
               <a
                 href={whatsappUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-11 items-center underline decoration-leaf decoration-2 underline-offset-8 hover:text-mint"
+                className="inline-flex min-h-11 items-center underline decoration-forest decoration-2 underline-offset-8 hover:text-cream"
               >
                 {WHATSAPP_DISPLAY}
               </a>
             </dd>
           </div>
           <div className="flex flex-col-reverse justify-end gap-2 bg-deep p-7">
-            <dt className="text-mint">Cobertura</dt>
+            <dt className="text-cream">Cobertura</dt>
             <dd className="font-display text-[1.85rem] font-extrabold leading-[1.1] tracking-tight sm:text-3xl">
               Bucaramanga + Área Metropolitana
             </dd>

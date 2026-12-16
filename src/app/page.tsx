@@ -2,7 +2,6 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { MobileWhatsAppBar } from "@/components/MobileWhatsAppBar";
 import { About } from "@/components/sections/About";
-import { Benefits } from "@/components/sections/Benefits";
 import { Clients } from "@/components/sections/Clients";
 import { Contact } from "@/components/sections/Contact";
 import { Coverage } from "@/components/sections/Coverage";
@@ -51,7 +50,6 @@ export default function Home() {
       <Header />
       <main id="contenido" className="flex-1">
         <Hero />
-        <Benefits />
         <About />
         <Clients />
         <HowItWorks />
