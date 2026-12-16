@@ -68,10 +68,10 @@ export function CoverageExplorer({ heading, action }: Props) {
                   className={`flex min-h-14 w-full cursor-pointer items-center gap-3 rounded-xl border px-4 text-left font-semibold shadow-soft transition-colors ${
                     selected
                       ? "border-forest bg-forest text-white"
-                      : "border-forest/10 bg-white text-ink hover:border-forest/40 hover:bg-mint"
+                      : "border-forest/10 bg-white text-ink hover:border-forest/40 hover:bg-cream"
                   }`}
                 >
-                  <MapPin aria-hidden className={`size-5 shrink-0 ${selected ? "text-mint" : "text-forest"}`} />
+                  <MapPin aria-hidden className={`size-5 shrink-0 ${selected ? "text-white" : "text-forest"}`} />
                   {m}
                   <span className="sr-only">: ver en el mapa</span>
                 </button>
@@ -90,7 +90,7 @@ export function CoverageExplorer({ heading, action }: Props) {
         <div
           id="coverage-map"
           ref={mapBox}
-          className="isolate aspect-[4/5] max-h-[560px] w-full overflow-hidden rounded-[28px] border border-forest/10 bg-mint shadow-soft min-[480px]:aspect-square"
+          className="isolate aspect-[4/5] max-h-[560px] w-full overflow-hidden rounded-[28px] border border-forest/10 bg-cream shadow-soft min-[480px]:aspect-square"
         >
           {mapRequested ? (
             <CoverageMap focus={focus} onSelect={setActive} />
@@ -98,7 +98,7 @@ export function CoverageExplorer({ heading, action }: Props) {
             <MapPlaceholder />
           )}
         </div>
-        <figcaption className="mt-3 text-center text-sm text-slate-copy">
+        <figcaption className="mt-3 text-center text-sm text-muted">
           <span className="font-semibold text-deep">Zona principal de cobertura.</span> Los
           marcadores indican el centro de cada municipio.
         </figcaption>
