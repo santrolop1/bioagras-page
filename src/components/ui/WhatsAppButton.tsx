@@ -35,7 +35,7 @@ export function WhatsAppButton({
       href={whatsappUrl()}
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-flex items-center justify-center gap-2.5 rounded-full py-2 text-center font-semibold leading-snug transition-colors sm:whitespace-nowrap duration-200 ${variants[variant]} ${sizes[size]} ${className}`}
+      className={`inline-flex items-center justify-center gap-2.5 rounded-md py-2 text-center font-semibold leading-snug transition-colors sm:whitespace-nowrap duration-200 ${variants[variant]} ${sizes[size]} ${className}`}
     >
       <MessageCircle aria-hidden className="size-5 shrink-0" strokeWidth={2.2} />
       <span>{children}</span>

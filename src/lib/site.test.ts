@@ -96,6 +96,10 @@ describe("guardián de contenido", () => {
     ["correos", /[\w.-]+@[\w-]+\.[a-z]{2,}/i],
     ["redes sociales", /(facebook|instagram|tiktok|linkedin)\.com/i],
     ["texto de relleno", /lorem ipsum/i],
+    [
+      "tokens de diseño retirados",
+      /\b(bg|text|border|decoration)-(mint|leaf|oil|oil-soft|mist|slate-copy)\b|pixel-corners/,
+    ],
   ])("no menciona %s", (_label, pattern) => {
     expect(source).not.toMatch(pattern);
   });

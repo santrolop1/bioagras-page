@@ -25,7 +25,7 @@ export function KeyFacts() {
                 href={whatsappUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-11 items-center underline decoration-forest decoration-2 underline-offset-8 hover:text-cream"
+                className="inline-flex min-h-11 items-center underline decoration-ember decoration-2 underline-offset-8 hover:text-ember"
               >
                 {WHATSAPP_DISPLAY}
               </a>

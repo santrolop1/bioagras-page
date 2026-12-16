@@ -4,10 +4,6 @@ import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 export function Hero() {
   return (
     <section id="inicio" aria-labelledby="hero-title" className="relative overflow-hidden bg-cream">
-      <div
-        aria-hidden
-        className="absolute inset-x-0 top-0 -z-10 h-full bg-[linear-gradient(180deg,#F6F4EC_0%,#ffffff_85%)]"
-      />
       <div className="mx-auto grid w-full max-w-6xl items-center gap-12 px-4 pb-20 pt-10 sm:px-6 sm:pt-14 lg:grid-cols-[1.1fr_1fr] lg:gap-16 lg:px-8 lg:pb-28 lg:pt-20">
         <div>
           <p className="inline-flex items-center gap-2 rounded-full bg-forest/10 px-3.5 py-1.5 text-sm font-semibold text-forest">
@@ -30,7 +26,7 @@ export function Hero() {
             </WhatsAppButton>
             <a
               href="#como-funciona"
-              className="inline-flex min-h-14 items-center justify-center gap-2 whitespace-nowrap rounded-full px-6 text-base font-semibold text-deep transition-colors hover:bg-forest/10"
+              className="inline-flex min-h-14 items-center justify-center gap-2 whitespace-nowrap rounded-md px-6 text-base font-semibold text-deep transition-colors hover:bg-forest/10"
             >
               Conocer nuestro proceso
               <ArrowDown aria-hidden className="size-4.5" />
@@ -50,9 +46,6 @@ export function Hero() {
             />
             <p className="relative font-display text-sm font-bold uppercase tracking-[0.2em] text-cream/70">
               BIOAGRAS
-            </p>
-            <p className="relative font-display text-3xl font-extrabold leading-tight text-cream sm:text-4xl">
-              De desecho a recurso.
             </p>
           </div>
           <div className="animate-rise absolute -left-3 top-6 rounded-2xl bg-white p-4 pr-6 shadow-lift [animation-delay:250ms] sm:-left-10 sm:top-10">

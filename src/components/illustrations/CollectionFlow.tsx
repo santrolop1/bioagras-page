@@ -9,11 +9,11 @@ const STEPS = [
 /** Recorrido del aceite, del generador a la planta certificada. */
 export function CollectionFlow() {
   return (
-    <figure className="relative border border-[#0B5C3C]/15 bg-[#F6F4EC] p-6 sm:p-8">
+    <figure className="relative border border-forest/15 bg-cream p-6 sm:p-8">
       <ol className="relative grid gap-4">
         {STEPS.map(({ icon: Icon, title, text }, i) => (
           <li key={title} className="relative flex items-center gap-4 bg-white p-4 shadow-soft">
-            <span className="grid size-14 shrink-0 place-items-center bg-[#0B5C3C] text-white">
+            <span className="grid size-14 shrink-0 place-items-center bg-forest text-white">
               <Icon aria-hidden className="size-7" strokeWidth={1.8} />
             </span>
             <span>
@@ -23,7 +23,7 @@ export function CollectionFlow() {
             {i < STEPS.length - 1 ? (
               <span
                 aria-hidden
-                className="absolute -bottom-4 left-11 h-4 w-0 border-l-2 border-dashed border-[#0B5C3C]/50"
+                className="absolute -bottom-4 left-11 h-4 w-0 border-l-2 border-dashed border-forest/50"
               />
             ) : null}
           </li>

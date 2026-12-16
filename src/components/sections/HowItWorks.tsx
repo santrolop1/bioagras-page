@@ -41,7 +41,7 @@ export function HowItWorks() {
               <span className="grid size-14 place-items-center rounded-2xl bg-forest text-white shadow-soft">
                 <Icon aria-hidden className="size-6" strokeWidth={1.9} />
               </span>
-              <span className="rounded-full bg-ember px-2 font-display text-sm font-bold text-white tabular-nums">
+              <span className="rounded-full bg-ember px-2 font-display text-sm font-bold text-deep tabular-nums">
                 {String(i + 1).padStart(2, "0")}
               </span>
             </div>
