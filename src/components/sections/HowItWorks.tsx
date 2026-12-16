@@ -34,19 +34,19 @@ export function HowItWorks() {
             {i < STEPS.length - 1 ? (
               <span
                 aria-hidden
-                className="absolute left-14 right-0 top-7 hidden border-t-2 border-dashed border-forest/25 lg:block"
+                className="absolute left-14 right-0 top-7 hidden border-t-2 border-dashed border-ember/40 lg:block"
               />
             ) : null}
             <div className="relative flex items-center gap-3">
               <span className="grid size-14 place-items-center rounded-2xl bg-forest text-white shadow-soft">
                 <Icon aria-hidden className="size-6" strokeWidth={1.9} />
               </span>
-              <span className="rounded-full bg-white px-2 font-display text-sm font-bold text-forest tabular-nums">
+              <span className="rounded-full bg-ember px-2 font-display text-sm font-bold text-white tabular-nums">
                 {String(i + 1).padStart(2, "0")}
               </span>
             </div>
             <h3 className="mt-5 font-display text-lg font-bold leading-snug text-ink">{title}</h3>
-            <p className="mt-1.5 leading-relaxed text-slate-copy">{text}</p>
+            <p className="mt-1.5 leading-relaxed text-muted">{text}</p>
           </li>
         ))}
       </ol>
