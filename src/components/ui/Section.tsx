@@ -23,7 +23,7 @@ type HeadingProps = {
 
 export function SectionHeading({ id, title, intro, className = "", tone = "dark" }: HeadingProps) {
   const titleColor = tone === "dark" ? "text-ink" : "text-white";
-  const introColor = tone === "dark" ? "text-slate-copy" : "text-mint";
+  const introColor = tone === "dark" ? "text-muted" : "text-cream";
   return (
     <div className={`max-w-2xl ${className}`}>
       <h2
