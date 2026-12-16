@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { ArrowDown } from "lucide-react";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
-import { PHOTOS } from "@/lib/site";
+import { PHOTOS, PRICE_DISPLAY } from "@/lib/site";
 
 export function Hero() {
   return (
@@ -16,11 +16,11 @@ export function Hero() {
             id="hero-title"
             className="mt-6 font-display text-[2.35rem] font-extrabold leading-[1.02] tracking-[-0.03em] text-ink text-balance min-[400px]:text-[2.75rem] sm:text-6xl lg:text-[3.75rem]"
           >
-            EL ACEITE USADO TIENE OTRO DESTINO.
+            TE COMPRAMOS EL ACEITE USADO A {PRICE_DISPLAY.toUpperCase()}.
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted text-pretty">
-            Lo recogemos en tu establecimiento y te pagamos por él. Una solución práctica para
-            gestionar el aceite de cocina usado de forma responsable.
+            Lo recogemos en tu establecimiento y te pagamos en el momento. Una solución práctica
+            para gestionar el aceite de cocina usado de forma responsable.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
             <WhatsAppButton size="lg" className="w-full sm:w-auto">

@@ -24,10 +24,6 @@ export function FinalDisposal() {
           <SectionHeading id="disposal-title" title="Disposición final del aceite" />
           <div className="mt-6 space-y-5 text-lg leading-relaxed text-muted">
             <p>
-              Después de la recolección, el aceite es enviado a plantas certificadas para su
-              disposición final.
-            </p>
-            <p>
               Así evitas que el aceite usado termine en desagües o en la basura, y cuentas con un
               recolector que se encarga de llevarlo al lugar adecuado.
             </p>

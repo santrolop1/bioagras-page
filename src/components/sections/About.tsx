@@ -15,8 +15,7 @@ export function About() {
               empresas y otros establecimientos que requieran una solución para su manejo.
             </p>
             <p>
-              Coordinamos la recolección directamente contigo, pagamos por el aceite recolectado y
-              lo enviamos a plantas certificadas para su disposición final.
+              Coordinamos la recolección directamente contigo. Mira el proceso completo más abajo.
             </p>
           </div>
         </div>
