@@ -30,21 +30,21 @@ export function Header() {
 
   return (
     <header
-      className={`sticky top-0 z-50 border-b bg-white/95 backdrop-blur transition-shadow ${
+      className={`sticky top-0 z-50 border-b bg-white transition-shadow ${
         scrolled || open ? "border-forest/10 shadow-soft" : "border-transparent"
       }`}
     >
-      <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-3 px-4 sm:h-18 sm:px-6 lg:px-8">
-        <a href="#inicio" className="flex min-h-11 items-center gap-2.5 rounded-lg" aria-label="BIOAGRAS, ir al inicio">
+      <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <a href="#inicio" className="flex min-h-11 items-center gap-2.5 rounded-md" aria-label="BIOAGRAS, ir al inicio">
           <Image
             src="/images/bioagras-logo.png"
             alt=""
             width={40}
             height={40}
-            className="pixelated size-9 rounded-lg sm:size-10"
+            className="pixelated size-9 rounded-md"
             priority
           />
-          <span className="font-display text-lg font-extrabold tracking-tight text-deep sm:text-xl">
+          <span className="font-display text-lg font-extrabold tracking-tight text-deep">
             BIOAGRAS
           </span>
         </a>
@@ -55,7 +55,7 @@ export function Header() {
               <li key={link.href}>
                 <a
                   href={link.href}
-                  className="inline-flex min-h-10 items-center rounded-full px-3 text-[0.92rem] font-medium text-slate-copy transition-colors hover:bg-mint hover:text-deep"
+                  className="inline-flex min-h-10 items-center rounded-md px-3 text-[0.92rem] font-medium text-muted transition-colors hover:bg-cream hover:text-deep"
                 >
                   {link.label}
                 </a>
@@ -69,7 +69,7 @@ export function Header() {
             href={whatsappUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden min-h-11 items-center gap-2 rounded-full bg-forest px-5 text-sm font-semibold text-white shadow-soft transition-colors hover:bg-deep sm:inline-flex"
+            className="hidden min-h-11 items-center gap-2 rounded-md bg-forest px-5 text-sm font-semibold text-white shadow-soft transition-colors hover:bg-deep sm:inline-flex"
           >
             <MessageCircle aria-hidden className="size-4.5" strokeWidth={2.2} />
             Solicitar recolección
@@ -79,7 +79,7 @@ export function Header() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Solicitar recolección por WhatsApp"
-            className="grid size-11 place-items-center rounded-full bg-forest text-white sm:hidden"
+            className="grid size-11 place-items-center rounded-md bg-forest text-white sm:hidden"
           >
             <MessageCircle aria-hidden className="size-5" strokeWidth={2.2} />
           </a>
@@ -89,7 +89,7 @@ export function Header() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Cerrar menú" : "Abrir menú"}
-            className="grid size-11 place-items-center rounded-full border border-forest/15 text-deep lg:hidden"
+            className="grid size-11 place-items-center rounded-md border border-forest/15 text-deep transition-colors hover:bg-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest lg:hidden"
           >
             {open ? <X aria-hidden className="size-5" /> : <Menu aria-hidden className="size-5" />}
           </button>
@@ -108,7 +108,7 @@ export function Header() {
               <a
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="flex min-h-12 items-center rounded-xl px-3 text-base font-medium text-ink hover:bg-mint"
+                className="flex min-h-12 items-center rounded-md px-3 text-base font-medium text-ink hover:bg-cream"
               >
                 {link.label}
               </a>
@@ -120,7 +120,7 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setOpen(false)}
-              className="flex min-h-12 items-center justify-center gap-2 rounded-full bg-forest px-5 font-semibold text-white"
+              className="flex min-h-12 items-center justify-center gap-2 rounded-md bg-forest px-5 font-semibold text-white"
             >
               <MessageCircle aria-hidden className="size-5" strokeWidth={2.2} />
               Solicitar recolección por WhatsApp
