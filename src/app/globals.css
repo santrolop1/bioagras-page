@@ -118,7 +118,7 @@ details > summary::-webkit-details-marker {
   border-radius: 9999px;
   background: var(--color-forest);
   border: 3px solid #fff;
-  box-shadow: 0 2px 6px rgb(6 95 70 / 0.45);
+  box-shadow: 0 2px 6px rgb(6 61 45 / 0.45);
 }
 .bioagras-map.leaflet-container .leaflet-popup-content-wrapper {
   border-radius: 14px;
