@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Inter_Tight } from "next/font/google";
+import { Inter, Manrope } from "next/font/google";
 import { SITE_URL, SITE_URL_CONFIGURED } from "@/lib/site";
 import "./globals.css";
 
@@ -9,8 +9,8 @@ const inter = Inter({
   display: "swap",
 });
 
-const interTight = Inter_Tight({
-  variable: "--font-inter-tight",
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
   weight: ["700", "800"],
   display: "swap",
@@ -60,7 +60,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="es-CO" className={`${inter.variable} ${interTight.variable}`}>
+    <html lang="es-CO" className={`${inter.variable} ${manrope.variable}`}>
       <body className="flex min-h-dvh flex-col">
         <a
           href="#contenido"

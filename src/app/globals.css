@@ -1,18 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-forest: #166a34;
-  --color-deep: #065f46;
-  --color-leaf: #22c55e;
-  --color-mint: #dcfce7;
-  --color-mist: #f3faf5;
-  --color-ink: #0f172a;
-  --color-slate-copy: #334155;
-  --color-oil: #d99a1e;
-  --color-oil-soft: #fdf3dc;
+  --color-forest: #0B5C3C;
+  --color-deep: #063D2D;
+  --color-ember: #F28C18;
+  --color-cream: #F6F4EC;
+  --color-ink: #17231E;
+  --color-muted: #59645D;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-inter-tight), var(--font-inter), ui-sans-serif,
+  --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif,
     system-ui, sans-serif;
 
   --shadow-soft: 0 1px 2px rgb(6 95 70 / 0.06), 0 8px 24px -12px rgb(6 95 70 / 0.18);
@@ -47,19 +44,9 @@ body {
 }
 
 :focus-visible {
-  outline: 3px solid var(--color-leaf);
+  outline: 3px solid var(--color-ember);
   outline-offset: 3px;
   border-radius: 6px;
-}
-
-/* Esquinas en escalón de píxel: guiño al personaje pixel-art. */
-.pixel-corners {
-  clip-path: polygon(
-    0 16px, 8px 16px, 8px 8px, 16px 8px, 16px 0,
-    calc(100% - 16px) 0, calc(100% - 16px) 8px, calc(100% - 8px) 8px, calc(100% - 8px) 16px, 100% 16px,
-    100% calc(100% - 16px), calc(100% - 8px) calc(100% - 16px), calc(100% - 8px) calc(100% - 8px), calc(100% - 16px) calc(100% - 8px), calc(100% - 16px) 100%,
-    16px 100%, 16px calc(100% - 8px), 8px calc(100% - 8px), 8px calc(100% - 16px), 0 calc(100% - 16px)
-  );
 }
 
 .pixelated {
@@ -89,7 +76,7 @@ details > summary::-webkit-details-marker {
 /* Mapa de cobertura (Leaflet) con la identidad de BIOAGRAS. */
 .bioagras-map.leaflet-container {
   font-family: var(--font-sans);
-  background: var(--color-mint);
+  background: var(--color-cream);
 }
 .bioagras-map.leaflet-container .leaflet-control-zoom {
   border: 0;
@@ -105,11 +92,11 @@ details > summary::-webkit-details-marker {
   color: var(--color-deep);
 }
 .bioagras-map.leaflet-container .leaflet-control-zoom a:hover {
-  background: var(--color-mint);
+  background: var(--color-cream);
 }
 .bioagras-map.leaflet-container .leaflet-control-attribution {
   font-size: 11px;
-  color: var(--color-slate-copy);
+  color: var(--color-muted);
   background: rgb(255 255 255 / 0.92);
   border-radius: 8px;
   margin: 0 12px 10px 0 !important;
