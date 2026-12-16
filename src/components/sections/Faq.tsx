@@ -4,7 +4,7 @@ import { FAQS } from "@/lib/site";
 
 export function Faq() {
   return (
-    <Section id="preguntas" labelledBy="faq-title" className="bg-mist">
+    <Section id="preguntas" labelledBy="faq-title" className="bg-cream">
       <div className="grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
         <SectionHeading
           id="faq-title"
@@ -26,7 +26,7 @@ export function Faq() {
                   className="size-5 shrink-0 text-forest transition-transform duration-200 group-open:rotate-180"
                 />
               </summary>
-              <p className="px-5 pb-5 text-[1.02rem] leading-relaxed text-slate-copy sm:px-6">{a}</p>
+              <p className="px-5 pb-5 text-[1.02rem] leading-relaxed text-muted sm:px-6">{a}</p>
             </details>
           ))}
         </div>

@@ -4,7 +4,7 @@ import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 
 export function Coverage() {
   return (
-    <Section id="cobertura" labelledBy="coverage-title" className="bg-mist">
+    <Section id="cobertura" labelledBy="coverage-title" className="bg-cream">
       <CoverageExplorer
         heading={
           <SectionHeading

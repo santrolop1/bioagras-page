@@ -13,9 +13,11 @@ export function Contact() {
                 id="contact-title"
                 className="font-display text-3xl font-extrabold leading-[1.08] tracking-[-0.02em] text-balance sm:text-4xl lg:text-5xl"
               >
-                ¿Tienes aceite usado? Contáctanos.
+                ¿TIENES ACEITE USADO?
+                <br />
+                HABLEMOS.
               </h2>
-              <p className="mt-4 max-w-xl text-lg leading-relaxed text-mint">
+              <p className="mt-4 max-w-xl text-lg leading-relaxed text-cream">
                 Cuéntanos cuántos litros tienes y dónde está tu establecimiento. Coordinamos la
                 recolección contigo.
               </p>
@@ -24,7 +26,7 @@ export function Contact() {
 
             <div className="grid gap-4">
               <div className="rounded-2xl bg-white/10 p-5 ring-1 ring-white/15">
-                <h3 className="flex items-center gap-2 text-sm font-semibold text-mint">
+                <h3 className="flex items-center gap-2 text-sm font-semibold text-cream">
                   <MessageCircle aria-hidden className="size-4" /> WhatsApp
                 </h3>
                 <a
@@ -37,7 +39,7 @@ export function Contact() {
                 </a>
               </div>
               <div className="rounded-2xl bg-white/10 p-5 ring-1 ring-white/15">
-                <h3 className="flex items-center gap-2 text-sm font-semibold text-mint">
+                <h3 className="flex items-center gap-2 text-sm font-semibold text-cream">
                   <Phone aria-hidden className="size-4" /> Teléfonos
                 </h3>
                 <ul className="mt-1">
