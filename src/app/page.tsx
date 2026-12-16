@@ -20,7 +20,7 @@ const jsonLd = {
       "@id": `${SITE_URL}/#organizacion`,
       name: "BIOAGRAS",
       url: SITE_URL,
-      image: `${SITE_URL}/images/bioagras-personaje.png`,
+      image: `${SITE_URL}/images/bioagras-logo.png`,
       description:
         "Recolección de aceite de cocina usado para establecimientos en Bucaramanga y su Área Metropolitana.",
       telephone: PHONES.map((p) => p.tel),
@@ -50,12 +50,12 @@ export default function Home() {
       <Header />
       <main id="contenido" className="flex-1">
         <Hero />
+        <KeyFacts />
         <About />
         <Clients />
         <HowItWorks />
-        <Coverage />
-        <KeyFacts />
         <FinalDisposal />
+        <Coverage />
         <Faq />
         <Contact />
       </main>
